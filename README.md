@@ -49,7 +49,7 @@ py -m venv .venv
 
 ## Ручное тестирование
 
-Каталог проверялся вручную через DevTools: Network и Console. Найденные в самом сайте дефекты записаны в [`bugs/`](bugs/README.md) в формате баг-репортов — сейчас там один дефект, `BUG-001` (jQuery загружается по HTTP и блокируется браузером как Mixed Content).
+Каталог проверялся вручную через DevTools: Network и Console. Проверки собраны в чек-лист [`checklists/catalogue.md`](checklists/catalogue.md). Найденные в самом сайте дефекты записаны в [`bugs/`](bugs/README.md) в формате баг-репортов — сейчас их два: `BUG-001` (jQuery загружается по HTTP и блокируется браузером как Mixed Content) и `BUG-002` (кнопка «Add to basket» не добавляет товар, а перезагружает страницу).
 
 ## Структура проекта
 
@@ -60,7 +60,11 @@ website_parser/
 │       └── tests.yml
 ├── bugs/
 │   ├── README.md
-│   └── BUG-001-mixed-content-jquery.md
+│   ├── BUG-001-mixed-content-jquery.md
+│   └── BUG-002.md
+├── checklists/
+│   ├── README.md
+│   └── catalogue.md
 ├── .gitignore
 ├── main.py
 ├── requirements.txt
