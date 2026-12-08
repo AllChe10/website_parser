@@ -47,6 +47,10 @@ py -m venv .venv
 .\.venv\Scripts\python.exe -m pytest -v
 ```
 
+## Ручное тестирование
+
+Каталог проверялся вручную через DevTools: Network и Console. Найденные в самом сайте дефекты записаны в [`bugs/`](bugs/README.md) в формате баг-репортов — сейчас там один дефект, `BUG-001` (jQuery загружается по HTTP и блокируется браузером как Mixed Content).
+
 ## Структура проекта
 
 ```text
@@ -54,6 +58,9 @@ website_parser/
 ├── .github/
 │   └── workflows/
 │       └── tests.yml
+├── bugs/
+│   ├── README.md
+│   └── BUG-001-mixed-content-jquery.md
 ├── .gitignore
 ├── main.py
 ├── requirements.txt
