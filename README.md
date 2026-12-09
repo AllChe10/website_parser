@@ -51,6 +51,8 @@ py -m venv .venv
 
 Каталог проверялся вручную через DevTools: Network и Console. Проверки собраны в чек-лист [`checklists/catalogue.md`](checklists/catalogue.md). Найденные в самом сайте дефекты записаны в [`bugs/`](bugs/README.md) в формате баг-репортов — сейчас их два: `BUG-001` (jQuery загружается по HTTP и блокируется браузером как Mixed Content) и `BUG-002` (кнопка «Add to basket» не добавляет товар, а перезагружает страницу).
 
+Те же дефекты заведены в учебном трекере YouTrack: [`BTS-2`](https://allche.youtrack.cloud/issue/BTS-2) — кнопка «Add to basket» и [`BTS-3`](https://allche.youtrack.cloud/issue/BTS-3) — Mixed Content с jQuery. Проект [открыт для чтения без учётной записи](https://allche.youtrack.cloud/projects/BTS).
+
 ## Структура проекта
 
 ```text
@@ -61,7 +63,7 @@ website_parser/
 ├── bugs/
 │   ├── README.md
 │   ├── BUG-001-mixed-content-jquery.md
-│   └── BUG-002.md
+│   └── BUG-002-add-to-basket-button.md
 ├── checklists/
 │   ├── README.md
 │   └── catalogue.md
