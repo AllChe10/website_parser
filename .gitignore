@@ -10,6 +10,7 @@ env/
 
 # Test and coverage artifacts
 .pytest_cache/
+artifacts/
 .coverage
 htmlcov/
 
